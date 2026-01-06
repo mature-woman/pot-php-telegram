@@ -1,4 +1,13 @@
 <?php
 
+// The library for languages support
+use mirzaev\languages\language;
+
+// Initializing dependencies
+require ROOT . 'vendor' . DIRECTORY_SEPARATOR . 'autoload.php';
+
+define('PROJECT_NAME', '');
+define('PROJECT_DOMAIN', '');
+
 // Initializing default theme for the views templater
 define('THEME', 'default');

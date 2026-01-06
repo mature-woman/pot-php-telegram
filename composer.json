@@ -22,10 +22,15 @@
 		"issues": "https://git.svoboda.works${REPO_LINK}/issues"
 	},
 	"require": {
-		"php": "^8.4",
+		"php": "^8.5",
 		"mirzaev/minimal": "^3.7",
 		"mirzaev/baza": "^3.3",		
-		"mirzaev/languages": "^1",		
+		"mirzaev/record": "^1.0",
+		"mirzaev/languages": "^1.0",
+		"mirzaev/currencies": "^2.0",
+		"mirzaev/unmarkdown": "^1.0",
+		"svoboda/time": "^1.0",
+		"badfarm/zanzara": "^0.9.1",
 		"twig/twig": "^3.2",
 		"twig/extra-bundle": "^3.7",
 		"twig/intl-extra": "^3.10"
