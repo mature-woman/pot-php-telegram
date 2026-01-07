@@ -8,15 +8,7 @@ namespace ${REPO_OWNER}\${REPO_NAME};
 use ${REPO_OWNER}\${REPO_NAME}\models\account,
 	${REPO_OWNER}\${REPO_NAME}\models\telegram\middlewares,
 	${REPO_OWNER}\${REPO_NAME}\models\telegram\commands,
-	${REPO_OWNER}\${REPO_NAME}\models\telegram\buttons,
-	${REPO_OWNER}\${REPO_NAME}\models\telegram\chat,
-	${REPO_OWNER}\${REPO_NAME}\models\telegram\account as telegram_account,
-	${REPO_OWNER}\${REPO_NAME}\models\telegram\settings,
-	${REPO_OWNER}\${REPO_NAME}\models\telegram\network,
-	${REPO_OWNER}\${REPO_NAME}\models\telegram\tariff,
-	${REPO_OWNER}\${REPO_NAME}\models\acquirings\yookassa,
-	${REPO_OWNER}\${REPO_NAME}\models\enumerations\tariff as tariff_type,
-	${REPO_OWNER}\${REPO_NAME}\models\telegram\processes\settings\chat\memory\messages as processes_settings_chat_memory_messages;
+	${REPO_OWNER}\${REPO_NAME}\models\telegram\settings;
 
 // Library for languages support
 use mirzaev\languages\language;
@@ -81,7 +73,6 @@ $$robot->middleware([middlewares::class, 'account']);
 $$robot->middleware([middlewares::class, 'language']);
 $$robot->middleware([middlewares::class, 'localization']);
 $$robot->middleware([middlewares::class, 'authorizations']);
-$$robot->middleware([middlewares::class, 'welcome']);
 
 // Initializing the robot commands handlers
 $$robot->onCommand('start', [commands::class, 'start']);

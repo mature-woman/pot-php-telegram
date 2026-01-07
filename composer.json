@@ -33,7 +33,8 @@
 		"badfarm/zanzara": "^0.9.1",
 		"twig/twig": "^3.2",
 		"twig/extra-bundle": "^3.7",
-		"twig/intl-extra": "^3.10"
+		"twig/intl-extra": "^3.10",
+		"react/filesystem": "^0.1.2"
 	},
 	"suggest": {
 		"mirzaev/files": "Easy working with files",
