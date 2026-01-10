@@ -9,7 +9,8 @@ return [
 
 	// Главное меню
 	'menu_title' => 'Главное меню',
-
+	'menu_update' => 'Последнее обновление',
+	
 	// Аккаунт
 	'account_title' => 'Аккаунт',
 	'account_authorized_system' => 'Доступ к системе',
