@@ -228,11 +228,11 @@ final class account extends core implements record_interface
 			$$settings->write(account: $$record->identifier);
 
 			// Writing the record into the database
-			$$record = $$this->database->read(
+			/* $$record = $$this->database->read(
 				filter: fn(record $$_record) => $$_record->identifier === $$record->identifier,
 				update: fn(record &$$_record) => $$_record = $$record,
 				amount: 1
-			)[0] ?? null;
+			)[0] ?? null; */
 
 			// Exit (success)
 			return $$record;
